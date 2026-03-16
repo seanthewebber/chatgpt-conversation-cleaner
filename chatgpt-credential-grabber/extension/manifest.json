@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT Credential Grabber",
+  "version": "1.0",
+  "description": "Captures ChatGPT cookies and Bearer token and sends them to local receiver.",
+  "permissions": [
+    "cookies",
+    "webRequest",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://chatgpt.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "ChatGPT Credential Grabber"
+  }
+}
